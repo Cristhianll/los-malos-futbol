@@ -38,3 +38,8 @@ src/
   components/       # PlayerForm, PlayerList, Segmented, Results
   App.jsx
 ```
+
+
+
+
+Link https://los-malos-futbol.cristhiandelacruz321.workers.dev
